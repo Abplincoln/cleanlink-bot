@@ -1,0 +1,16 @@
+# Secret files
+credentials.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# ngrok
+ngrok.exe
+
+# System
+.DS_Store
+Thumbs.db
