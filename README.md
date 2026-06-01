@@ -26,7 +26,7 @@ directly to the Oyo State Waste Management Authority (OSWMA).
 ## Setup Instructions
 
 ### 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/cleanlink-bot.git
+git clone https://github.com/abplincoln/cleanlink-bot.git
 cd cleanlink-bot
 
 ### 2. Create virtual environment
