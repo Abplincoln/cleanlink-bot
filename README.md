@@ -2,7 +2,7 @@
 
 **Cleaner Communities Made Easy**
 
-A WhatsApp-based AI waste complaint system connecting LAUTECH students 
+A WhatsApp-based AI waste complaint system connecting Ogbomosho people
 directly to the Oyo State Waste Management Authority (OSWMA).
 
 ## What It Does
@@ -11,7 +11,6 @@ directly to the Oyo State Waste Management Authority (OSWMA).
 - AI (GPT-4o) analyzes the photo and classifies waste type and priority
 - Complaint is logged to a Google Sheets dashboard for OSWMA
 - Students track complaints with a unique ID
-- Airtime reward sent automatically on resolution
 
 ## Tech Stack
 
@@ -21,7 +20,6 @@ directly to the Oyo State Waste Management Authority (OSWMA).
 | Backend | Python + Flask |
 | AI image analysis | OpenAI GPT-4o Vision |
 | Data storage | Google Sheets |
-| Reward delivery | Africa's Talking Airtime API |
 
 ## Setup Instructions
 
@@ -60,4 +58,4 @@ Paste the ngrok URL into Twilio sandbox webhook settings.
 
 ## Built By
 
-Abraham Blessing — Hackathon(OORC IDEATION) 2025, Ogbomoso, Oyo State
+Abraham Blessing — Hackathon(OORC IDEATION) 2026, Ogbomoso, Oyo State

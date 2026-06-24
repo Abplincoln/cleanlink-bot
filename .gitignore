@@ -1,6 +1,5 @@
 # Secret files
 credentials.json
-.env
 
 # Python
 __pycache__/
@@ -14,3 +13,5 @@ ngrok.exe
 # System
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
